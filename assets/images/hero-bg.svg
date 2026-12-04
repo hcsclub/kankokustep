@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 640" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fdeedd"/>
+      <stop offset="0.6" stop-color="#fbf7f0"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9cc7c9"/>
+      <stop offset="1" stop-color="#6fa8ad"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="640" fill="url(#sky)"/>
+  <circle cx="1270" cy="150" r="70" fill="#f2a65a" opacity="0.9"/>
+  <!-- 먼 산 -->
+  <path d="M0 360 C140 280 220 300 330 250 C430 205 520 260 620 230 C760 185 840 250 960 215 C1080 180 1180 240 1300 205 C1420 170 1520 230 1600 210 V640 H0Z" fill="#c9d8cf"/>
+  <!-- 중간 산 -->
+  <path d="M0 410 C120 350 230 380 360 330 C480 285 560 345 700 315 C840 285 920 350 1060 320 C1200 290 1300 340 1440 300 C1520 280 1570 300 1600 295 V640 H0Z" fill="#8fb3a2"/>
+  <!-- 가까운 산 -->
+  <path d="M0 450 C160 410 260 440 420 405 C560 375 660 430 820 410 C980 390 1080 430 1240 400 C1380 375 1500 410 1600 395 V640 H0Z" fill="#4f7f6d"/>
+  <!-- 호수 -->
+  <path d="M0 470 C300 455 600 480 900 465 C1200 452 1400 470 1600 462 V640 H0Z" fill="url(#water)"/>
+  <g stroke="#fbf7f0" stroke-width="3" stroke-linecap="round" opacity="0.6">
+    <path d="M120 520h90M300 560h70M1380 515h100M1180 590h80"/>
+  </g>
+  <!-- 징검다리(스텝) -->
+  <g fill="#fbf7f0" stroke="#1f4e5f" stroke-width="3">
+    <ellipse cx="760" cy="612" rx="62" ry="16"/>
+    <ellipse cx="880" cy="575" rx="54" ry="14"/>
+    <ellipse cx="985" cy="543" rx="46" ry="12"/>
+    <ellipse cx="1075" cy="516" rx="38" ry="10"/>
+    <ellipse cx="1150" cy="494" rx="30" ry="8"/>
+  </g>
+  <g fill="#e2725b">
+    <circle cx="760" cy="606" r="5"/><circle cx="880" cy="569" r="4.5"/><circle cx="985" cy="538" r="4"/><circle cx="1075" cy="512" r="3.5"/><circle cx="1150" cy="491" r="3"/>
+  </g>
+  <!-- 감나무 -->
+  <g transform="translate(1430 330)">
+    <path d="M30 140 C28 100 34 70 30 40" stroke="#5b4636" stroke-width="10" fill="none" stroke-linecap="round"/>
+    <path d="M30 70 C10 55 0 50 -20 52 M32 60 C50 45 62 44 80 46" stroke="#5b4636" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <g fill="#e2725b"><circle cx="-18" cy="62" r="9"/><circle cx="6" cy="52" r="8"/><circle cx="58" cy="54" r="9"/><circle cx="80" cy="58" r="8"/><circle cx="34" cy="30" r="9"/><circle cx="18" cy="38" r="7"/></g>
+  </g>
+  <!-- 기와집 -->
+  <g transform="translate(1235 368)">
+    <rect x="10" y="20" width="90" height="38" fill="#fbf7f0" stroke="#1f4e5f" stroke-width="3"/>
+    <path d="M-12 24 C20 10 90 10 122 24 L110 4 C80 -6 30 -6 0 4Z" fill="#1f4e5f"/>
+    <rect x="44" y="32" width="22" height="26" fill="#c98b5d"/>
+  </g>
+</svg>

@@ -1,0 +1,46 @@
+# ===== 韓国語ステップ 사이트 설정 =====
+title: 韓国語ステップ
+title_ko: 한국어 스텝
+tagline: 短い文で、聞いて、読んで、一歩ずつ。
+description: 韓国語を初めて学ぶ大人のための対訳サイト。短い韓国語の文章を日本語訳・カタカナ発音・音声といっしょに読み、聞いて、くり返して身につけます。
+url: "https://kankokustep.com"
+baseurl: ""
+lang: ja
+timezone: Asia/Tokyo
+author: 辛光泰（シン・グァンテ）
+email: naul2@naver.com
+
+# 글 주소 형식: /posts/영문슬러그/
+permalink: /posts/:title/
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+  - scope: { path: "" }
+    values: { layout: page }
+
+# 카테고리(메뉴에는 올리지 않고 글 분류로만 사용)
+categories_list:
+  - 韓国の田舎暮らし
+  - 韓国の食と旅
+  - 韓国の文化と人々
+
+# 애드센스 승인 후 게시자 ID를 넣으면 광고 코드가 자동으로 들어갑니다 (예: ca-pub-1234567890123456)
+adsense_client: ""
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - _drafts
+  - tools

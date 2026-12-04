@@ -1,0 +1,12 @@
+<li class="post-card" data-level="{{ include.post.level }}">
+  <a href="{{ include.post.url }}">
+    <div class="card-meta">
+      {% if include.post.number %}<span class="post-no">No.{{ include.post.number }}</span>{% endif %}
+      <span class="badge level-{% if include.post.level == '入門' %}nyumon{% else %}shokyu{% endif %}">{{ include.post.level }}</span>
+      {% if include.post.category %}<span class="badge cat">{{ include.post.category }}</span>{% endif %}
+    </div>
+    <h3>{{ include.post.title }}</h3>
+    {% if include.post.title_ko %}<p class="title-ko" lang="ko">{{ include.post.title_ko }}</p>{% endif %}
+    {% if include.post.description %}<p class="excerpt">{{ include.post.description }}</p>{% endif %}
+  </a>
+</li>

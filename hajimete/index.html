@@ -1,0 +1,24 @@
+---
+layout: default
+title: はじめての韓国語｜記事一覧
+description: 韓国語を初めて学ぶ方のための対訳記事の一覧です。入門・初級のレベル別に、韓国の田舎暮らし・食と旅・文化と人々の話を、日本語訳と音声つきで読めます。
+---
+<div class="wrap narrow">
+  <header class="page-head">
+    <h1>はじめての韓国語</h1>
+    <p class="title-ko" lang="ko">처음 배우는 한국어</p>
+    <p class="lead">短い文章（3〜5文）と、少し長めの読みもの（10文ほど）をのせています。気になる記事から、音声といっしょに読んでみてください。</p>
+  </header>
+  <div class="filter" role="group" aria-label="レベルで絞り込む">
+    <button type="button" data-level="all" aria-pressed="true">すべて</button>
+    <button type="button" data-level="入門" aria-pressed="false">入門</button>
+    <button type="button" data-level="初級" aria-pressed="false">初級</button>
+  </div>
+  {% if site.posts.size > 0 %}
+  <ul class="post-list">
+    {% for post in site.posts %}{% include post-card.html post=post %}{% endfor %}
+  </ul>
+  {% else %}
+  <p class="empty">最初の記事を準備しています。もうしばらくお待ちください。</p>
+  {% endif %}
+</div>

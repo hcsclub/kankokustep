@@ -1,0 +1,77 @@
+---
+layout: default
+title: 韓国語ステップ｜短い文で聞いて読む、大人のための韓国語
+body_class: home
+---
+<section class="hero">
+  <div class="wrap hero-inner">
+    <p class="hero-kicker">はじめて韓国語を学ぶ大人のための対訳サイト</p>
+    <h1 class="hero-title">韓国語ステップ<span class="hero-ko" lang="ko">한국어 스텝</span></h1>
+    <p class="hero-lead">短い文を、訳といっしょに見て、聞いて、くり返し読む。<br>江原道の山あいの村から、一歩ずつの韓国語をお届けします。</p>
+    <a class="btn" href="/hajimete/">はじめての韓国語を読む</a>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap narrow">
+    <h2 class="section-title"><span class="step-no">01</span>このサイトの学び方</h2>
+    <div class="prose">
+      <p>大人になってから語学を始めると、多くの方がまず単語を覚え、文法の表を広げます。けれども、韓国語ステップの考え方は少しちがいます。</p>
+      <p>短い韓国語の文を、日本語訳といっしょに見る。その文の音を聞く。そして、何度もくり返して読み、聞く。意味のわかる文を少しずつ体に入れていくことが、いちばんの近道だと私たちは考えています。</p>
+    </div>
+    <ol class="steps">
+      <li><span class="n">STEP 1</span><strong>見る</strong><p>韓国語の文と日本語訳を並べて読み、意味をつかみます。</p></li>
+      <li><span class="n">STEP 2</span><strong>聞く</strong><p>段落ごとの音声で、ネイティブの自然な音を聞きます。</p></li>
+      <li><span class="n">STEP 3</span><strong>くり返す</strong><p>「練習モード」で訳を隠し、音声とともに何度も読みます。</p></li>
+    </ol>
+    <div class="prose">
+      <h3>一つの記事の中身</h3>
+      <ul>
+        <li>段落ごとに <strong>韓国語・カタカナ発音・日本語訳・音声</strong> をのせています。</li>
+        <li>記事の最後には、その記事で使った <strong>今日の単語</strong> と <strong>今日の文法</strong> をまとめています。</li>
+        <li><strong>ひとことメモ</strong> では、韓国の田舎で暮らす筆者の小さな体験をお話しします。</li>
+      </ul>
+      <h3>レベルについて</h3>
+      <table class="level-table">
+        <tr><th><span class="badge level-nyumon">入門</span></th><td>すべての文にカタカナ発音がついています。ハングルがまだ読めなくても大丈夫です。</td></tr>
+        <tr><th><span class="badge level-shokyu">初級</span></th><td>むずかしい単語にだけカタカナ発音をつけています。ハングルを読む練習にどうぞ。</td></tr>
+      </table>
+      <p class="note">カタカナ発音は、実際の発音に近づけた「目安」です。韓国語には日本語にない音もありますので、かならず音声もいっしょに聞いてください。</p>
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap narrow">
+    <h2 class="section-title"><span class="step-no">02</span>新着記事</h2>
+    {% if site.posts.size > 0 %}
+    <ul class="post-list">
+      {% for post in site.posts limit: 6 %}{% include post-card.html post=post %}{% endfor %}
+    </ul>
+    <p class="more"><a class="btn ghost" href="/hajimete/">記事をすべて見る</a></p>
+    {% else %}
+    <p class="empty">最初の記事を準備しています。もうしばらくお待ちください。</p>
+    {% endif %}
+    <div class="cats">
+      <div class="cat-box"><strong>韓国の田舎暮らし</strong><p>山と川の町・華川の四季と、村の人々の毎日。</p></div>
+      <div class="cat-box"><strong>韓国の食と旅</strong><p>家庭の味、市場の風景、旅で使える韓国語。</p></div>
+      <div class="cat-box"><strong>韓国の文化と人々</strong><p>習慣や行事から見える、韓国の人々の心。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap narrow">
+    <h2 class="section-title"><span class="step-no">03</span>運営者について</h2>
+    <div class="profile">
+      <img class="profile-mark" src="/assets/images/profile-village.svg" alt="江原道・華川の山あいの村のイラスト" width="160" height="160">
+      <div class="prose">
+        <p class="profile-name">辛光泰（シン・グァンテ）<span lang="ko">신광태</span></p>
+        <p>韓国・江原道（カンウォンド）の華川（ファチョン）の山あいの村で暮らしながら、文章を書いています。華川は、北漢江（プッカンガン）の上流にある山と湖の町で、冬の「ヤマメ祭り」で知られています。</p>
+        <p>1961年、山を切り開いて畑をつくる「火田民（ファジョンミン）」の家に生まれました。30年間、江原道の地方公務員として働き、華川郡では広報係長、面長（村長にあたる役職）、観光政策課長などを務めました。市民記者として人々の暮らしを描いた記事は500本をこえ、韓国の放送局KBSのラジオ通信員としても活動しました。</p>
+        <p>このサイトでは、韓国の田舎の暮らしや食べもの、人々の素顔を、やさしい韓国語でお伝えします。</p>
+        <p><a href="/about/">運営者情報をくわしく見る →</a></p>
+      </div>
+    </div>
+  </div>
+</section>
