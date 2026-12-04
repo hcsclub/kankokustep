@@ -144,3 +144,9 @@ img{max-width:100%;height:auto}
   .para{padding:14px 16px}
   .para .ko{font-size:1.15rem}
 }
+
+/* post figure */
+.post-figure{margin:20px 0}
+.post-figure img{display:block;width:100%;border-radius:12px}
+.post-figure figcaption{font-size:.85rem;color:var(--muted);text-align:center;margin-top:6px}
+.para .ja small{display:block;margin-top:6px;font-size:.85rem;color:var(--muted)}
