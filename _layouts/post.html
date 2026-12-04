@@ -1,0 +1,39 @@
+---
+layout: default
+---
+<article class="wrap narrow post">
+  <header class="post-head">
+    <div class="post-meta-top">
+      {% if page.number %}<span class="post-no">No.{{ page.number }}</span>{% endif %}
+      {% if page.level %}<span class="badge level-{% if page.level == '入門' %}nyumon{% else %}shokyu{% endif %}">{{ page.level }}</span>{% endif %}
+      {% if page.category %}<span class="badge cat">{{ page.category }}</span>{% endif %}
+    </div>
+    <h1>{{ page.title }}</h1>
+    {% if page.title_ko %}<p class="title-ko" lang="ko">{{ page.title_ko }}</p>{% endif %}
+    <time class="post-date" datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%Y年%-m月%-d日' }}</time>
+  </header>
+
+  <div class="study-tools" role="group" aria-label="表示の切り替え">
+    <span class="study-tools-label">練習モード：</span>
+    <button type="button" class="toggle" data-target="kana" aria-pressed="true">カタカナ発音</button>
+    <button type="button" class="toggle" data-target="ja" aria-pressed="true">日本語訳</button>
+  </div>
+
+  <div class="prose post-body">
+    {{ content }}
+  </div>
+
+  <aside class="kana-note">
+    <strong>カタカナ発音について</strong>：カタカナは実際の発音に近づけた目安です。韓国語には日本語にない音もありますので、かならず音声もいっしょに聞いてください。
+  </aside>
+
+  <nav class="post-nav" aria-label="記事の移動">
+    {% if page.next %}
+      <a class="next" href="{{ page.next.url }}"><span class="label">次の記事へ</span><span class="t">{{ page.next.title }}</span></a>
+    {% endif %}
+    {% if page.previous %}
+      <a class="prev" href="{{ page.previous.url }}"><span class="label">前の記事</span><span class="t">{{ page.previous.title }}</span></a>
+    {% endif %}
+    <a class="all" href="/hajimete/">記事一覧に戻る</a>
+  </nav>
+</article>

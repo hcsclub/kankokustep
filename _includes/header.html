@@ -1,0 +1,14 @@
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/" aria-label="韓国語ステップ ホーム">
+      <img src="/assets/images/logo-mark.svg" alt="" width="40" height="40">
+      <span class="brand-text">
+        <span class="brand-ja">韓国語ステップ</span>
+        <span class="brand-ko" lang="ko">한국어 스텝</span>
+      </span>
+    </a>
+    <nav class="main-nav" aria-label="メインメニュー">
+      <a href="/hajimete/" {% if page.url contains '/hajimete/' or page.layout == 'post' %}class="active"{% endif %}>はじめての韓国語</a>
+    </nav>
+  </div>
+</header>
