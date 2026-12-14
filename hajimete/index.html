@@ -15,9 +15,10 @@ description: 韓国語を初めて学ぶ方のための対訳記事の一覧で�
     <button type="button" data-level="初級" aria-pressed="false">初級</button>
   </div>
   {% if site.posts.size > 0 %}
-  <ul class="post-list">
+  <ul class="post-list" data-per-page="10">
     {% for post in site.posts %}{% include post-card.html post=post %}{% endfor %}
   </ul>
+  <nav class="pager" aria-label="ページ" hidden></nav>
   {% else %}
   <p class="empty">最初の記事を準備しています。もうしばらくお待ちください。</p>
   {% endif %}

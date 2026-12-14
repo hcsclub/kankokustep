@@ -78,9 +78,14 @@ img{max-width:100%;height:auto}
 .post-card .title-ko{margin:0;font-size:.92rem;color:var(--coral)}
 .post-card .excerpt{margin:6px 0 0;font-size:.9rem;color:var(--muted);line-height:1.7}
 .card-meta{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
-.filter{display:flex;gap:8px;margin:0 0 20px}
+.filter{display:flex;gap:8px;margin:0 0 20px;scroll-margin-top:90px}
 .filter button{font:inherit;font-size:.9rem;padding:4px 16px;border-radius:999px;border:1.5px solid var(--navy);background:var(--white);color:var(--navy);cursor:pointer}
 .filter button[aria-pressed="true"]{background:var(--navy);color:var(--white)}
+.pager{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:28px 0 48px}
+.pager[hidden]{display:none}
+.pager a{min-width:40px;text-align:center;padding:6px 14px;border-radius:999px;border:1.5px solid var(--navy);background:var(--white);color:var(--navy);text-decoration:none;font-weight:700;line-height:1.6}
+.pager a:hover{background:var(--sand);color:var(--navy)}
+.pager a[aria-current="page"]{background:var(--navy);color:var(--white);pointer-events:none}
 
 /* pages */
 .page,.post{padding:40px 20px 64px}
