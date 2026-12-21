@@ -1,0 +1,32 @@
+# 새 글·수정한 글을 빙(Bing)과 네이버(Naver)에 IndexNow로 바로 알립니다.
+# - main 브랜치에 글(_posts)이 올라오면 자동으로 실행됩니다.
+# - Actions 탭 > "IndexNow" > "Run workflow" 버튼으로 사이트 전체 주소를 한 번에 보낼 수도 있습니다.
+name: IndexNow
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "_posts/**"
+  workflow_dispatch:
+    inputs:
+      all:
+        description: "사이트맵의 모든 주소를 보낼까요? (true = 전체)"
+        required: false
+        default: "true"
+
+jobs:
+  indexnow:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Submit URLs to IndexNow (Bing, Naver)
+        env:
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+          EVENT: ${{ github.event_name }}
+          SEND_ALL: ${{ github.event.inputs.all }}
+        run: python3 tools/indexnow.py
