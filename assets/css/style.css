@@ -37,6 +37,8 @@ img{max-width:100%;height:auto}
 .btn{display:inline-block;background:var(--coral);color:var(--white);text-decoration:none;font-weight:700;padding:12px 26px;border-radius:999px;box-shadow:0 4px 0 #b9533f}
 .btn:hover{color:var(--white);transform:translateY(1px);box-shadow:0 3px 0 #b9533f}
 .btn.ghost{background:transparent;color:var(--navy);border:2px solid var(--navy);box-shadow:none}
+.hero-btns{display:flex;flex-wrap:wrap;gap:12px}
+.hero-btns .ghost{background:var(--white);padding:10px 24px}
 
 /* sections */
 .section{padding:64px 0}
@@ -170,3 +172,15 @@ a.badge.cat:hover{color:var(--coral)}
 .post-figure img{display:block;width:100%;border-radius:12px}
 .post-figure figcaption{font-size:.85rem;color:var(--muted);text-align:center;margin-top:6px}
 .para .ja small{display:block;margin-top:6px;font-size:.85rem;color:var(--muted)}
+
+/* ハングル入門 */
+.course{list-style:none;padding:0;margin:20px 0;display:grid;gap:10px}
+.course-item{display:grid;grid-template-columns:72px 1fr;gap:4px 14px;align-items:baseline;background:var(--white);border:1px solid var(--line);border-radius:12px;padding:14px 18px;color:var(--ink);text-decoration:none}
+a.course-item{border-color:var(--coral)}
+a.course-item:hover{background:#fff6e9;color:var(--ink)}
+.course .no{font-size:.85rem;font-weight:700;color:var(--coral)}
+.course strong{color:var(--navy)}
+.course .letters{display:inline-block;white-space:nowrap;font-family:var(--ko);font-weight:700;color:var(--green);margin-left:10px}
+.course .goal{grid-column:2;font-size:.9rem;color:var(--muted);line-height:1.7}
+.course .soon{font-size:.75rem;color:var(--muted);background:var(--sand);border-radius:999px;padding:1px 10px;margin-left:8px;white-space:nowrap}
+.kana-table td:last-child{white-space:nowrap}

@@ -36,6 +36,7 @@ layout: default
     {% if page.previous %}
       <a class="prev" href="{{ page.previous.url }}"><span class="label">前の記事</span><span class="t">{{ page.previous.title }}</span></a>
     {% endif %}
+    {% if page.level == '入門' %}<a class="all" href="/nyumon/">ハングル入門の目次に戻る</a>{% endif %}
     <a class="all" href="/hajimete/">記事一覧に戻る</a>
   </nav>
 </article>
