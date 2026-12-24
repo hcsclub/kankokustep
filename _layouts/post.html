@@ -6,7 +6,7 @@ layout: default
     <div class="post-meta-top">
       {% if page.number %}<span class="post-no">No.{{ page.number }}</span>{% endif %}
       {% if page.level %}<span class="badge level-{% if page.level == '入門' %}nyumon{% else %}shokyu{% endif %}">{{ page.level }}</span>{% endif %}
-      {% if page.category %}<span class="badge cat">{{ page.category }}</span>{% endif %}
+      {% if page.category %}{% assign cat = site.data.categories | where: "name", page.category | first %}<a class="badge cat" href="{{ cat.url }}">{{ page.category }}</a>{% endif %}
     </div>
     <h1>{{ page.title }}</h1>
     {% if page.title_ko %}<p class="title-ko" lang="ko">{{ page.title_ko }}</p>{% endif %}
@@ -24,8 +24,10 @@ layout: default
   </div>
 
   <aside class="kana-note">
-    <strong>カタカナ発音について</strong>：カタカナは実際の発音に近づけた目安です。韓国語には日本語にない音もありますので、かならず音声もいっしょに聞いてください。
+    <strong>カタカナ発音について</strong>：カタカナは実際の発音に近づけた目安です。韓国語には日本語にない音もありますので、かならず音声もいっしょに聞いてください。音声は、AIの音声合成で作成しています。
   </aside>
+
+  {% include related.html %}
 
   <nav class="post-nav" aria-label="記事の移動">
     {% if page.next %}

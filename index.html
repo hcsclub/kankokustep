@@ -21,7 +21,7 @@ body_class: home
     </div>
     <ol class="steps">
       <li><span class="n">STEP 1</span><strong>見る</strong><p>韓国語の文と日本語訳を並べて読み、意味をつかみます。</p></li>
-      <li><span class="n">STEP 2</span><strong>聞く</strong><p>段落ごとの音声で、ネイティブの自然な音を聞きます。</p></li>
+      <li><span class="n">STEP 2</span><strong>聞く</strong><p>段落ごとの音声で、韓国語の音とリズムを聞きます。</p></li>
       <li><span class="n">STEP 3</span><strong>くり返す</strong><p>「練習モード」で訳を隠し、音声とともに何度も読みます。</p></li>
     </ol>
     <div class="prose">
@@ -33,10 +33,10 @@ body_class: home
       </ul>
       <h3>レベルについて</h3>
       <table class="level-table">
-        <tr><th><span class="badge level-nyumon">入門</span></th><td>すべての文にカタカナ発音がついています。ハングルがまだ読めなくても大丈夫です。</td></tr>
+        <tr><th><span class="badge level-nyumon">入門</span></th><td>すべての文にカタカナ発音がつきます。ハングルがまだ読めない方のための記事で、ただいま準備中です。</td></tr>
         <tr><th><span class="badge level-shokyu">初級</span></th><td>むずかしい単語にだけカタカナ発音をつけています。ハングルを読む練習にどうぞ。</td></tr>
       </table>
-      <p class="note">カタカナ発音は、実際の発音に近づけた「目安」です。韓国語には日本語にない音もありますので、かならず音声もいっしょに聞いてください。</p>
+      <p class="note">カタカナ発音は、実際の発音に近づけた「目安」です。韓国語には日本語にない音もありますので、かならず音声もいっしょに聞いてください。音声は、AIの音声合成で作成しています。</p>
       <p><a href="/about-site/">このサイトについてくわしく見る →</a></p>
     </div>
   </div>
@@ -54,9 +54,8 @@ body_class: home
     <p class="empty">最初の記事を準備しています。もうしばらくお待ちください。</p>
     {% endif %}
     <div class="cats">
-      <div class="cat-box"><strong>韓国の田舎暮らし</strong><p>山と川の町・華川の四季と、村の人々の毎日。</p></div>
-      <div class="cat-box"><strong>韓国の食と旅</strong><p>家庭の味、市場の風景、旅で使える韓国語。</p></div>
-      <div class="cat-box"><strong>韓国の文化と人々</strong><p>習慣や行事から見える、韓国の人々の心。</p></div>
+      {% for c in site.data.categories %}<a class="cat-box" href="{{ c.url }}"><strong>{{ c.name }}</strong><p>{{ c.text }}</p></a>
+      {% endfor %}
     </div>
   </div>
 </section>

@@ -1,0 +1,10 @@
+# 카테고리 이름 → 주소와 짧은 설명 (글 머리말의 category 값과 이름이 같아야 합니다)
+- name: 韓国の田舎暮らし
+  url: /category/inaka/
+  text: 山と川の町・華川の四季と、村の人々の毎日。
+- name: 韓国の食と旅
+  url: /category/shoku-tabi/
+  text: 家庭の味、市場の風景、旅で使える韓国語。
+- name: 韓国の文化と人々
+  url: /category/bunka/
+  text: 習慣や行事から見える、韓国の人々の心。
