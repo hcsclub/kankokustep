@@ -56,6 +56,16 @@ img{max-width:100%;height:auto}
 .level-table th{width:80px}
 .cats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:36px}
 .cat-box{background:var(--white);border-radius:14px;padding:16px;border-top:4px solid var(--green)}
+a.cat-box{display:block;text-decoration:none;color:var(--ink);transition:.15s}
+a.cat-box:hover{transform:translateY(-2px);border-top-color:var(--coral)}
+.cat-nav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+.cat-nav a{font-size:.9rem;padding:4px 16px;border-radius:999px;border:1.5px solid var(--green);background:var(--white);color:var(--green);text-decoration:none}
+.cat-nav a:hover,.cat-nav a[aria-current]{background:var(--green);color:var(--white)}
+.cat-intro{margin-bottom:20px}
+a.badge.cat{text-decoration:none}
+a.badge.cat:hover{color:var(--coral)}
+.related{margin-top:40px}
+.related h2{font-family:var(--round);font-size:1.2rem;color:var(--navy);margin:0 0 14px}
 .cat-box strong{color:var(--green)}
 .cat-box p{margin:4px 0 0;font-size:.9rem;color:var(--muted);line-height:1.6}
 .profile{display:flex;gap:28px;align-items:flex-start}

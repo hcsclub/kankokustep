@@ -1,0 +1,18 @@
+---
+layout: default
+---
+{% assign list = site.posts | where: "category", page.category_name %}
+<div class="wrap narrow">
+  <header class="page-head">
+    <h1>{{ page.category_name }}</h1>
+    <p class="title-ko" lang="ko">{{ page.title_ko }}</p>
+  </header>
+  <div class="prose cat-intro">
+    {{ content }}
+  </div>
+  {% include category-nav.html %}
+  <ul class="post-list">
+    {% for post in list %}{% include post-card.html post=post %}{% endfor %}
+  </ul>
+  <p class="more"><a class="btn ghost" href="/hajimete/">記事をすべて見る</a></p>
+</div>

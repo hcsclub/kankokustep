@@ -1,0 +1,14 @@
+{% assign slugs = site.data.related[page.slug] %}
+<section class="related" aria-labelledby="related-title">
+  <h2 id="related-title">あわせて読みたい記事</h2>
+  <ul class="post-list">
+    {% if slugs %}
+      {% for s in slugs %}
+        {% for p in site.posts %}{% if p.slug == s %}{% include post-card.html post=p %}{% endif %}{% endfor %}
+      {% endfor %}
+    {% else %}
+      {% assign same = site.posts | where: "category", page.category | where_exp: "p", "p.url != page.url" %}
+      {% for p in same limit: 3 %}{% include post-card.html post=p %}{% endfor %}
+    {% endif %}
+  </ul>
+</section>
