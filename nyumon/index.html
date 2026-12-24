@@ -1,0 +1,61 @@
+---
+layout: default
+title: ハングル入門｜意味がわからなくても、読める
+description: ハングルをまったく知らない方のための入門コースです。文字のしくみから母音・子音・パッチムまで、カタカナ発音とローマ字で一歩ずつ学べます。読み方の約束と学習の進め方もご案内します。
+---
+<div class="wrap narrow page">
+  <header class="page-head">
+    <h1>ハングル入門</h1>
+    <p class="title-ko" lang="ko">한글 입문</p>
+    <p class="lead">意味がわからなくても、読める。ハングルをまったく知らない方のためのコースです。</p>
+  </header>
+  <div class="prose">
+    <p>韓国の街を歩くと、どの看板もハングルで書かれています。○や□や棒がならんでいて、まるで暗号のように見えるかもしれません。</p>
+    <p>けれども、ハングルは暗号ではありません。日本語のひらがなと同じ「音を表す文字」です。基本になる母音は10個、基本の子音は14個。この24個の組み合わせ方がわかれば、はじめて見る単語でも声に出して読めるようになります。</p>
+    <p>このコースの目標は、ただ一つ。<strong>「意味はわからなくても、読める」</strong>ようになることです。文法は覚えなくてかまいません。まず読めるようになると、看板もメニューも、歌の歌詞カードも、急に身近なものになります。</p>
+    <p>うれしいことに、読めるようになると意味までわかってしまう単語もたくさんあります。たとえば <span lang="ko">이유</span>（イユ）は「理由」、<span lang="ko">무리</span>（ムリ）は「無理」、<span lang="ko">도로</span>（トロ）は「道路」。韓国語と日本語は、漢字から生まれた言葉をたくさん分け合っているからです。</p>
+
+    <h2>コースの目次</h2>
+    <p>全{{ site.data.nyumon.size }}回です。第1回から順番に公開していきます。</p>
+    <ol class="course">
+      {% for l in site.data.nyumon %}{% assign hit = nil %}{% if l.slug != "" %}{% assign hit = site.posts | where: "slug", l.slug | first %}{% endif %}
+      <li>{% if hit %}<a class="course-item" href="{{ hit.url }}">{% else %}<div class="course-item">{% endif %}
+        <span class="no">第{{ forloop.index }}回</span>
+        <span><strong>{{ l.title }}</strong>{% if l.letters != "" %}<span class="letters" lang="ko">{{ l.letters }}</span>{% endif %}{% unless hit %}<span class="soon">これから公開</span>{% endunless %}</span>
+        <span class="goal">{{ l.goal }}</span>
+      {% if hit %}</a>{% else %}</div>{% endif %}</li>{% endfor %}
+    </ol>
+
+    <h2>学び方</h2>
+    <ul>
+      <li>一日15〜20分が目安です。急がず、一回分を二日に分けてもかまいません。</li>
+      <li>まずハングルだけを見て声に出し、あとでカタカナとローマ字を確かめます。</li>
+      <li>音声を聞いて、口の形をまねします。音声は、AIの音声合成で作成しています。</li>
+      <li>間違えても大丈夫です。文字を見て、口を動かした回数だけ、ハングルは読めるようになります。</li>
+    </ul>
+
+    <h2>読み方の約束</h2>
+    <p>ハングル入門では、カタカナとローマ字の二つで音を示します。カタカナだけでは区別できない音があるからです。たとえば <span lang="ko">오</span> と <span lang="ko">어</span> はどちらも「オ」ですが、ローマ字なら o と eo で見分けられます。</p>
+    <h3>カタカナの約束</h3>
+    <table class="kana-table">
+      <tr><th>書き方</th><th>意味</th><th>例</th></tr>
+      <tr><td>小さい ㇰ・プ・ㇺ・ㇽ</td><td>母音をつけずに、口の形だけで止める音。「ク」「プ」「ム」「ル」とはっきり言いません。</td><td><span lang="ko">책</span> チェㇰ<br><span lang="ko">봄</span> ポㇺ<br><span lang="ko">물</span> ムㇽ</td></tr>
+      <tr><td>小さい ッ</td><td>つまる音。語の最後にあれば、舌を上の歯の裏につけて止めます。</td><td><span lang="ko">옷</span> オッ</td></tr>
+      <tr><td>ン</td><td>n と ng の二つの音があります。違いはローマ字で確かめます。</td><td><span lang="ko">산</span> サン san<br><span lang="ko">강</span> カン gang</td></tr>
+    </table>
+    <h3>ローマ字の約束</h3>
+    <p>街の標識やパスポートで使われる韓国のローマ字表記をもとに、実際の発音に合わせて書いています。</p>
+    <table class="kana-table">
+      <tr><th>つづり</th><th>どんな音？</th><th>例</th></tr>
+      <tr><td>eo</td><td>口を開けた「オ」。「エオ」と読みません。</td><td><span lang="ko">서울</span> seo-ul ソウㇽ</td></tr>
+      <tr><td>eu</td><td>口を横に引いた「ウ」。「エウ」と読みません。</td><td><span lang="ko">음악</span> eu-mak ウマㇰ</td></tr>
+      <tr><td>ae・oe</td><td>ae は「エ」、oe は「ウェ」。</td><td><span lang="ko">개</span> gae ケ</td></tr>
+      <tr><td>g・d・b・j</td><td>語の初めでは k・t・p・ch に近く、にごらずに聞こえます。</td><td><span lang="ko">부산</span> bu-san プサン</td></tr>
+      <tr><td>kk・tt・pp・ss・jj</td><td>息を出さず、つめて言う強い音（濃音）。</td><td><span lang="ko">빵</span> ppang ッパン</td></tr>
+    </table>
+    <h3>「釜山」は Busan なのに、なぜ「プサン」？</h3>
+    <p>韓国の標識では <span lang="ko">부산</span> を Busan と書きますが、日本語では「プサン」と言います。<span lang="ko">ㅂ</span> が語の初めではにごらず、p と b の中間の音になるためです。大邱（<span lang="ko">대구</span> Daegu）を「テグ」と言うのも同じ理由です。</p>
+    <p class="note">カタカナとローマ字は、音に近づくための目安です。「はじめての韓国語」の記事では、読みやすさのために「ム」「ル」などをふつうの大きさで書いています。</p>
+    <p class="more"><a class="btn ghost" href="/hajimete/">はじめての韓国語の記事を見る</a></p>
+  </div>
+</div>

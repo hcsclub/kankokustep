@@ -8,7 +8,8 @@
       </span>
     </a>
     <nav class="main-nav" aria-label="メインメニュー">
-      <a href="/hajimete/" {% if page.url contains '/hajimete/' or page.layout == 'post' %}class="active"{% endif %}>はじめての韓国語</a>
+      <a href="/nyumon/" {% if page.url == '/nyumon/' or page.level == '入門' %}class="active"{% endif %}>ハングル入門</a>
+      <a href="/hajimete/" {% if page.url contains '/hajimete/' or page.layout == 'post' and page.level != '入門' %}class="active"{% endif %}>はじめての韓国語</a>
       <a href="/about-site/" {% if page.url == '/about-site/' %}class="active"{% endif %}>ABOUT</a>
     </nav>
   </div>
