@@ -1,6 +1,6 @@
 # 글마다 아래쪽에 보여 줄 관련 글 (영문슬러그: [관련 글 슬러그 3개])
 # 여기에 없는 새 글은 같은 카테고리의 최근 글이 자동으로 나옵니다.
-welcome: [topik-and-how-to-learn, jinjja-gwaenchana, talk-to-korean-travelers]
+welcome: [hangul-structure, topik-and-how-to-learn, jinjja-gwaenchana]
 kimjang: [godeulppaegi, metal-chopsticks, ondol]
 right-side-traffic: [card-payment-korea, talk-to-korean-travelers, metal-chopsticks]
 tojongbeol: [godeulppaegi, street-cats, kkachi-magpie]
@@ -30,3 +30,4 @@ korean-word-spacing: [topik-and-how-to-learn, jinjja-gwaenchana, san-vs-ssi]
 rural-house-loan: [ondol, street-cats, rural-county-population]
 metal-chopsticks: [kimjang, card-payment-korea, talk-to-korean-travelers]
 card-payment-korea: [five-day-market, five-day-market-grandma, metal-chopsticks]
+hangul-structure: [welcome, korean-word-spacing, topik-and-how-to-learn]
