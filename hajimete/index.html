@@ -10,17 +10,10 @@ description: 韓国語を初めて学ぶ方のための対訳記事の一覧で�
     <p class="lead">一つの記事は10〜15段落ほどで、一段落ずつ、韓国語・日本語訳・音声を並べています。気になる記事から、音声といっしょに読んでみてください。ハングルがまだ読めない方は、<a href="/nyumon/">ハングル入門</a>から始めるのがおすすめです。</p>
   </header>
   {% include category-nav.html %}
-  {% assign nyumon = site.posts | where: "level", "入門" %}
-  {% if nyumon.size > 0 %}
-  <div class="filter" role="group" aria-label="レベルで絞り込む">
-    <button type="button" data-level="all" aria-pressed="true">すべて</button>
-    <button type="button" data-level="入門" aria-pressed="false">入門</button>
-    <button type="button" data-level="初級" aria-pressed="false">初級</button>
-  </div>
-  {% endif %}
-  {% if site.posts.size > 0 %}
+  {% assign list = site.posts | where_exp: "p", "p.level != '入門'" %}
+  {% if list.size > 0 %}
   <ul class="post-list" data-per-page="10">
-    {% for post in site.posts %}{% include post-card.html post=post %}{% endfor %}
+    {% for post in list %}{% include post-card.html post=post %}{% endfor %}
   </ul>
   <nav class="pager" aria-label="ページ" hidden></nav>
   {% else %}
