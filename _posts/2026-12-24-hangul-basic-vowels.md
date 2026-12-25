@@ -202,7 +202,7 @@ image: /assets/images/0032/0032-01.png
 
 ## まとめと次回
 
-<p>今日のポイントは三つです。①「オ」は、口を開ける <span lang="ko">ㅓ</span> と丸める <span lang="ko">ㅗ</span>。②「ウ」は、横に引く <span lang="ko">ㅡ</span> と丸める <span lang="ko">ㅜ</span>。③母音だけのときは、音のない <span lang="ko">ㅇ</span> をつける。次の第3回では、短い枝が2本になった「ヤ行」の母音を学びます。</p>
+<p>今日のポイントは三つです。①「オ」は、口を開ける <span lang="ko">ㅓ</span> と丸める <span lang="ko">ㅗ</span>。②「ウ」は、横に引く <span lang="ko">ㅡ</span> と丸める <span lang="ko">ㅜ</span>。③母音だけのときは、音のない <span lang="ko">ㅇ</span> をつける。次の<a href="/posts/hangul-y-vowels/">第3回</a>では、短い枝が2本になった「ヤ行」の母音を学びます。</p>
 
 ## 今日の単語
 
