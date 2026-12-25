@@ -2,11 +2,11 @@
 title: ハングルのしくみ ― 部品5つで、もう6文字読める
 title_ko: 한글의 구조 ― 부품 다섯 개로 벌써 여섯 글자
 date: 2026-12-24 15:00:00 +0900
-number: "0031"
+lesson: 1
 level: 入門
 category: 韓国の文化と人々
 description: ハングルをまったく知らない方のための入門・第1回です。ハングル1文字は子音と母音の「部品の組み合わせ」。部品5つで6文字を読み、田んぼや苗などの短い単語まで、音声とカタカナ発音で練習します。
-image: /assets/images/0031/0031-01.png
+image: /assets/images/n01/n01-01.png
 ---
 
 <p class="lesson-no"><a href="/nyumon/">ハングル入門</a>　第1回</p>
@@ -14,7 +14,7 @@ image: /assets/images/0031/0031-01.png
 <p class="intro">○や□や棒がならんだハングルは、暗号のように見えるかもしれません。でも、しくみはとても単純です。今日は部品を5つだけ使って、ハングルを読んでみましょう。読み終わるころには、短い単語も声に出して読めるようになります。</p>
 
 <figure class="post-figure">
-<img src="/assets/images/0031/0031-01.png" alt="ハングルの文字をならべた図" width="2184" height="1600">
+<img src="/assets/images/n01/n01-01.png" alt="ハングルの文字をならべた図" width="2184" height="1600">
 <figcaption>これがハングルです。今日はこの中の「<span lang="ko">나</span>」が読めるようになります。</figcaption>
 </figure>
 
@@ -34,7 +34,7 @@ image: /assets/images/0031/0031-01.png
 <p class="ko letters" lang="ko">나</p>
 <p class="kana">ナ<span class="rom">na</span></p>
 <p class="ja">わたし・ぼく</p>
-<audio controls preload="none" src="/assets/audio/0031/0031-01.mp3"></audio>
+<audio controls preload="none" src="/assets/audio/n01/n01-01.mp3"></audio>
 </div>
 
 <p>はじめて読めた <span lang="ko">나</span> は、それだけで「わたし・ぼく」という意味の単語です。もう韓国語が一つ読めました。</p>
@@ -44,7 +44,7 @@ image: /assets/images/0031/0031-01.png
 <p>母音が縦長の棒（<span lang="ko">ㅏ ㅓ ㅣ</span> など）なら子音は左に、母音が横長の棒（<span lang="ko">ㅗ ㅜ ㅡ</span> など）なら子音は上に置きます。さらに、いちばん下に子音がもう一つつくことがあります。これをパッチム（下じき）と言います。</p>
 
 <figure class="post-figure">
-<img src="/assets/images/0031/0031-02.png" alt="ハングルの部品の置き方4通り。나は左と右、노は上と下、난は左・右・下、논は上・中・下" width="1680" height="570" loading="lazy">
+<img src="/assets/images/n01/n01-02.png" alt="ハングルの部品の置き方4通り。나は左と右、노は上と下、난は左・右・下、논は上・中・下" width="1680" height="570" loading="lazy">
 <figcaption>部品の置き方は、基本の4通り</figcaption>
 </figure>
 
@@ -54,7 +54,7 @@ image: /assets/images/0031/0031-01.png
 <p class="ko letters" lang="ko">나　노　난　논</p>
 <p class="kana">ナ　ノ　ナン　ノン<span class="rom">na · no · nan · non</span></p>
 <p class="ja">図の4文字を、左から順に読んでみましょう。</p>
-<audio controls preload="none" src="/assets/audio/0031/0031-02.mp3"></audio>
+<audio controls preload="none" src="/assets/audio/n01/n01-02.mp3"></audio>
 </div>
 
 <p class="note">母音には、第9回で習う <span lang="ko">ㅘ</span> のように、二つが合体した形もあります。そのときは子音の下と右を母音が囲みますが、読む順番は同じです。</p>
@@ -73,14 +73,14 @@ image: /assets/images/0031/0031-01.png
 <p class="ko letters" lang="ko">나　노　니</p>
 <p class="kana">ナ　ノ　ニ<span class="rom">na · no · ni</span></p>
 <p class="ja"><span lang="ko">ㄴ</span> の行。舌先を上の歯ぐきにつけて出す音です。</p>
-<audio controls preload="none" src="/assets/audio/0031/0031-03.mp3"></audio>
+<audio controls preload="none" src="/assets/audio/n01/n01-03.mp3"></audio>
 </div>
 
 <div class="para" id="p04">
 <p class="ko letters" lang="ko">마　모　미</p>
 <p class="kana">マ　モ　ミ<span class="rom">ma · mo · mi</span></p>
 <p class="ja"><span lang="ko">ㅁ</span> の行。唇を閉じてから出す音です。</p>
-<audio controls preload="none" src="/assets/audio/0031/0031-04.mp3"></audio>
+<audio controls preload="none" src="/assets/audio/n01/n01-04.mp3"></audio>
 </div>
 
 <p>部品5つで、もう6文字読めました。ひらがなの「な」と「の」は形がまったく違いますが、<span lang="ko">나</span> と <span lang="ko">노</span> には同じ <span lang="ko">ㄴ</span> が入っています。だから、部品を覚えれば、はじめて見る文字も読めるのです。残りの部品を、これから少しずつふやしていきます。</p>
@@ -93,7 +93,7 @@ image: /assets/images/0031/0031-01.png
 <p class="ko letters" lang="ko">나　모　논　몸　만　님</p>
 <p class="kana">ナ　モ　ノン　モㇺ　マン　ニㇺ<span class="rom">na · mo · non · mom · man · nim</span></p>
 <p class="ja">わたし、苗、田んぼ、体、万、〜さま</p>
-<audio controls preload="none" src="/assets/audio/0031/0031-05.mp3"></audio>
+<audio controls preload="none" src="/assets/audio/n01/n01-05.mp3"></audio>
 </div>
 
 <p><span lang="ko">논</span>（田んぼ）に植える若い稲が <span lang="ko">모</span>（苗）です。田植えのことは <span lang="ko">모내기</span>（モネギ）と言います。<span lang="ko">몸</span> は「モム」と二つの音で読まず、唇を閉じたまま「モㇺ」と一息で止めましょう。</p>
@@ -112,35 +112,35 @@ image: /assets/images/0031/0031-01.png
 <p class="ko" lang="ko">한글은 소리를 적는 글자입니다.</p>
 <p class="kana">ハングルン ソリルㇽ チョンヌン クㇽチャイㇺニダ。<span class="rom">han-geu-reun so-ri-reul jeong-neun geul-ja-im-ni-da</span></p>
 <p class="ja">ハングルは、音を書き表す文字です。</p>
-<audio controls preload="none" src="/assets/audio/0031/0031-06.mp3"></audio>
+<audio controls preload="none" src="/assets/audio/n01/n01-06.mp3"></audio>
 </div>
 
 <div class="para" id="p07">
 <p class="ko" lang="ko">세종대왕이 만들었습니다.</p>
 <p class="kana">セジョンデワンイ マンドゥロッスㇺニダ。<span class="rom">se-jong-dae-wang-i man-deu-reot-seum-ni-da</span></p>
 <p class="ja">世宗大王がつくりました。</p>
-<audio controls preload="none" src="/assets/audio/0031/0031-07.mp3"></audio>
+<audio controls preload="none" src="/assets/audio/n01/n01-07.mp3"></audio>
 </div>
 
 <div class="para" id="p08">
 <p class="ko" lang="ko">10월 9일은 한글날입니다.</p>
 <p class="kana">シウォㇽ クイルン ハングㇽラリㇺニダ。<span class="rom">si-wol gu-i-reun han-geul-la-rim-ni-da</span></p>
 <p class="ja">10月9日はハングルの日です。</p>
-<audio controls preload="none" src="/assets/audio/0031/0031-08.mp3"></audio>
+<audio controls preload="none" src="/assets/audio/n01/n01-08.mp3"></audio>
 </div>
 
 <div class="para" id="p09">
 <p class="ko" lang="ko">우리 마을에는 논이 있습니다.</p>
 <p class="kana">ウリ マウレヌン ノニ イッスㇺニダ。<span class="rom">u-ri ma-eu-re-neun no-ni it-seum-ni-da</span></p>
 <p class="ja">わたしたちの村には田んぼがあります。</p>
-<audio controls preload="none" src="/assets/audio/0031/0031-09.mp3"></audio>
+<audio controls preload="none" src="/assets/audio/n01/n01-09.mp3"></audio>
 </div>
 
 <div class="para" id="p10">
 <p class="ko" lang="ko">저는 한글을 배웁니다.</p>
 <p class="kana">チョヌン ハングルㇽ ペウㇺニダ。<span class="rom">jeo-neun han-geu-reul bae-um-ni-da</span></p>
 <p class="ja">わたしはハングルを学んでいます。</p>
-<audio controls preload="none" src="/assets/audio/0031/0031-10.mp3"></audio>
+<audio controls preload="none" src="/assets/audio/n01/n01-10.mp3"></audio>
 </div>
 
 <p>1行目の「ハングルン」のように、文字を一つずつ読んだときと音が変わるところがあります。前のパッチムが次の母音につながるためです。くわしくは第12回で学びます。</p>

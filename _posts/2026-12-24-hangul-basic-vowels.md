@@ -2,11 +2,11 @@
 title: ハングルの基本の母音6つ ― 二つの「オ」と二つの「ウ」は口の形で言い分ける
 title_ko: 한글의 기본 모음 여섯 개 ― '오'와 '어', '우'와 '으'는 입 모양으로
 date: 2026-12-24 15:50:00 +0900
-number: "0032"
+lesson: 2
 level: 入門
 category: 韓国の文化と人々
 description: ハングル入門・第2回は、基本の母音6つです。日本語では同じ「オ」「ウ」に聞こえる音も、口の形を変えれば言い分けられます。書き順の図と音声で練習し、子ども、きゅうりなどの単語まで読んでみましょう。
-image: /assets/images/0032/0032-01.png
+image: /assets/images/n02/n02-01.png
 ---
 
 <p class="lesson-no"><a href="/nyumon/">ハングル入門</a>　第2回</p>
@@ -14,7 +14,7 @@ image: /assets/images/0032/0032-01.png
 <p class="intro">前回は、ハングル1文字が「部品の組み合わせ」でできていることを知りました。今回は、母音の部品を6つ覚えます。日本語の「オ」と「ウ」が、韓国語ではそれぞれ二つに分かれます。鏡を用意して、口の形をまねしながら読んでみましょう。</p>
 
 <figure class="post-figure">
-<img src="/assets/images/0032/0032-01.png" alt="基本の母音6つ。아、어、오、우、으、이" width="1200" height="800">
+<img src="/assets/images/n02/n02-01.png" alt="基本の母音6つ。아、어、오、우、으、이" width="1200" height="800">
 <figcaption>今日覚える6つの母音です。大きい字が読むときの形、小さい字が母音の部品です。</figcaption>
 </figure>
 
@@ -23,7 +23,7 @@ image: /assets/images/0032/0032-01.png
 <p>日本語の母音は「アイウエオ」の5つ。韓国語では「オ」が2つ、「ウ」が2つあります。コツは耳よりも口の形です。鏡を見ながら練習しましょう。</p>
 
 <figure class="post-figure">
-<img src="/assets/images/0032/0032-02.png" alt="母音6つの口の形。ㅏは大きく開ける、ㅓはたてに開ける、ㅗは丸めてつき出す、ㅜはもっとすぼめる、ㅡは横に引く、ㅣはイの口" width="1680" height="450" loading="lazy">
+<img src="/assets/images/n02/n02-02.png" alt="母音6つの口の形。ㅏは大きく開ける、ㅓはたてに開ける、ㅗは丸めてつき出す、ㅜはもっとすぼめる、ㅡは横に引く、ㅣはイの口" width="1680" height="450" loading="lazy">
 <figcaption>母音6つの口の形</figcaption>
 </figure>
 
@@ -47,48 +47,48 @@ image: /assets/images/0032/0032-01.png
 <p class="ko letters" lang="ko">아<span class="jamo">ㅏ</span></p>
 <p class="kana">ア<span class="rom">a　"father" の a</span></p>
 <p class="ja"><b>音</b>日本語の「ア」とほぼ同じ。口を大きく開けます。<br><b>形</b>縦棒の右に短い枝。枝が「外（右）」に出ると明るいア。</p>
-<img class="strokes" src="/assets/images/0032/0032-03.png" alt="ㅏ の書き順（2画）" width="208" height="100" loading="lazy">
-<audio controls preload="none" src="/assets/audio/0032/0032-01.mp3"></audio>
+<img class="strokes" src="/assets/images/n02/n02-03.png" alt="ㅏ の書き順（2画）" width="208" height="100" loading="lazy">
+<audio controls preload="none" src="/assets/audio/n02/n02-01.mp3"></audio>
 </div>
 
 <div class="para" id="p02">
 <p class="ko letters" lang="ko">어<span class="jamo">ㅓ</span></p>
 <p class="kana">オ（口を開けて）<span class="rom">eo　"uh" に近い音</span></p>
 <p class="ja"><b>音</b>「ア」の口の形のまま「オ」と言います。唇は丸めません。<br><b>形</b><span lang="ko">ㅏ</span> を左右ひっくり返した形。枝は左。</p>
-<img class="strokes" src="/assets/images/0032/0032-04.png" alt="ㅓ の書き順（2画）" width="208" height="100" loading="lazy">
-<audio controls preload="none" src="/assets/audio/0032/0032-02.mp3"></audio>
+<img class="strokes" src="/assets/images/n02/n02-04.png" alt="ㅓ の書き順（2画）" width="208" height="100" loading="lazy">
+<audio controls preload="none" src="/assets/audio/n02/n02-02.mp3"></audio>
 </div>
 
 <div class="para" id="p03">
 <p class="ko letters" lang="ko">오<span class="jamo">ㅗ</span></p>
 <p class="kana">オ（口を丸めて）<span class="rom">o　"go" の出だし</span></p>
 <p class="ja"><b>音</b>唇をしっかり丸めて前につき出し「オ」。<br><b>形</b>横棒の上に枝。口を上に向けて「オー！」。</p>
-<img class="strokes" src="/assets/images/0032/0032-05.png" alt="ㅗ の書き順（2画）" width="208" height="100" loading="lazy">
-<audio controls preload="none" src="/assets/audio/0032/0032-03.mp3"></audio>
+<img class="strokes" src="/assets/images/n02/n02-05.png" alt="ㅗ の書き順（2画）" width="208" height="100" loading="lazy">
+<audio controls preload="none" src="/assets/audio/n02/n02-03.mp3"></audio>
 </div>
 
 <div class="para" id="p04">
 <p class="ko letters" lang="ko">우<span class="jamo">ㅜ</span></p>
 <p class="kana">ウ（口を丸めて）<span class="rom">u　"moon" の oo</span></p>
 <p class="ja"><b>音</b>口笛を吹くように唇をつき出して「ウ」。<br><b>形</b>横棒の下に枝。<span lang="ko">ㅗ</span> を逆さにした形。</p>
-<img class="strokes" src="/assets/images/0032/0032-06.png" alt="ㅜ の書き順（2画）" width="208" height="100" loading="lazy">
-<audio controls preload="none" src="/assets/audio/0032/0032-04.mp3"></audio>
+<img class="strokes" src="/assets/images/n02/n02-06.png" alt="ㅜ の書き順（2画）" width="208" height="100" loading="lazy">
+<audio controls preload="none" src="/assets/audio/n02/n02-04.mp3"></audio>
 </div>
 
 <div class="para" id="p05">
 <p class="ko letters" lang="ko">으<span class="jamo">ㅡ</span></p>
 <p class="kana">ウ（口を横に引いて）<span class="rom">eu　英語にない音</span></p>
 <p class="ja"><b>音</b>「イ」の口の形のまま「ウ」と言います。<br><b>形</b>横に一本。口も横にまっすぐ引きます。</p>
-<img class="strokes" src="/assets/images/0032/0032-07.png" alt="ㅡ の書き順（1画）" width="100" height="100" loading="lazy">
-<audio controls preload="none" src="/assets/audio/0032/0032-05.mp3"></audio>
+<img class="strokes" src="/assets/images/n02/n02-07.png" alt="ㅡ の書き順（1画）" width="100" height="100" loading="lazy">
+<audio controls preload="none" src="/assets/audio/n02/n02-05.mp3"></audio>
 </div>
 
 <div class="para" id="p06">
 <p class="ko letters" lang="ko">이<span class="jamo">ㅣ</span></p>
 <p class="kana">イ<span class="rom">i　"see" の ee</span></p>
 <p class="ja"><b>音</b>日本語の「イ」とほぼ同じ。<br><b>形</b>縦に一本。「イ」の縦棒と覚えましょう。</p>
-<img class="strokes" src="/assets/images/0032/0032-08.png" alt="ㅣ の書き順（1画）" width="100" height="100" loading="lazy">
-<audio controls preload="none" src="/assets/audio/0032/0032-06.mp3"></audio>
+<img class="strokes" src="/assets/images/n02/n02-08.png" alt="ㅣ の書き順（1画）" width="100" height="100" loading="lazy">
+<audio controls preload="none" src="/assets/audio/n02/n02-06.mp3"></audio>
 </div>
 
 ## 続けて読んでみよう
@@ -99,28 +99,28 @@ image: /assets/images/0032/0032-01.png
 <p class="ko letters" lang="ko">아　어　오　우　으　이</p>
 <p class="kana">ア　オ　オ　ウ　ウ　イ<span class="rom">a · eo · o · u · eu · i</span></p>
 <p class="ja">6つの母音を、順番に読みます。</p>
-<audio controls preload="none" src="/assets/audio/0032/0032-07.mp3"></audio>
+<audio controls preload="none" src="/assets/audio/n02/n02-07.mp3"></audio>
 </div>
 
 <div class="para" id="p08">
 <p class="ko letters" lang="ko">이　으　우　오　어　아</p>
 <p class="kana">イ　ウ　ウ　オ　オ　ア<span class="rom">i · eu · u · o · eo · a</span></p>
 <p class="ja">今度は逆の順番です。</p>
-<audio controls preload="none" src="/assets/audio/0032/0032-08.mp3"></audio>
+<audio controls preload="none" src="/assets/audio/n02/n02-08.mp3"></audio>
 </div>
 
 <div class="para" id="p09">
 <p class="ko letters" lang="ko">어　오　어　오</p>
 <p class="kana">オ　オ　オ　オ<span class="rom">eo · o · eo · o</span></p>
 <p class="ja">開けて、丸めて、開けて、丸めて。二つの「オ」を聞きくらべましょう。</p>
-<audio controls preload="none" src="/assets/audio/0032/0032-09.mp3"></audio>
+<audio controls preload="none" src="/assets/audio/n02/n02-09.mp3"></audio>
 </div>
 
 <div class="para" id="p10">
 <p class="ko letters" lang="ko">으　우　으　우</p>
 <p class="kana">ウ　ウ　ウ　ウ<span class="rom">eu · u · eu · u</span></p>
 <p class="ja">横に引いて、丸めて、横に引いて、丸めて。二つの「ウ」を聞きくらべましょう。</p>
-<audio controls preload="none" src="/assets/audio/0032/0032-10.mp3"></audio>
+<audio controls preload="none" src="/assets/audio/n02/n02-10.mp3"></audio>
 </div>
 
 ## 読める単語
@@ -131,7 +131,7 @@ image: /assets/images/0032/0032-01.png
 <p class="ko letters" lang="ko">아이　오이　아우　이　오</p>
 <p class="kana">アイ　オイ　アウ　イ　オ<span class="rom">a-i · o-i · a-u · i · o</span></p>
 <p class="ja">子ども、きゅうり、年下のきょうだい、歯・数字の2、数字の5</p>
-<audio controls preload="none" src="/assets/audio/0032/0032-11.mp3"></audio>
+<audio controls preload="none" src="/assets/audio/n02/n02-11.mp3"></audio>
 </div>
 
 <p><span lang="ko">이</span>（イ）は「歯」と「数字の2」、一つの音に二つの意味があります。どちらなのかは、文の流れでわかります。また、<span lang="ko">아우</span> は少し古い感じの言葉で、ふだんの会話では <span lang="ko">동생</span>（トンセン）をよく使います。</p>
@@ -150,28 +150,28 @@ image: /assets/images/0032/0032-01.png
 <p class="ko" lang="ko">이것은 오이입니다.</p>
 <p class="kana">イゴスン オイイㇺニダ。<span class="rom">i-geo-seun o-i-im-ni-da</span></p>
 <p class="ja">これはきゅうりです。</p>
-<audio controls preload="none" src="/assets/audio/0032/0032-12.mp3"></audio>
+<audio controls preload="none" src="/assets/audio/n02/n02-12.mp3"></audio>
 </div>
 
 <div class="para" id="p13">
 <p class="ko" lang="ko">아이가 오이를 먹습니다.</p>
 <p class="kana">アイガ オイルㇽ モㇰスㇺニダ。<span class="rom">a-i-ga o-i-reul meok-seum-ni-da</span></p>
 <p class="ja">子どもがきゅうりを食べています。</p>
-<audio controls preload="none" src="/assets/audio/0032/0032-13.mp3"></audio>
+<audio controls preload="none" src="/assets/audio/n02/n02-13.mp3"></audio>
 </div>
 
 <div class="para" id="p14">
 <p class="ko" lang="ko">저는 아우가 있습니다.</p>
 <p class="kana">チョヌン アウガ イッスㇺニダ。<span class="rom">jeo-neun a-u-ga it-seum-ni-da</span></p>
 <p class="ja">わたしには年下のきょうだいがいます。</p>
-<audio controls preload="none" src="/assets/audio/0032/0032-14.mp3"></audio>
+<audio controls preload="none" src="/assets/audio/n02/n02-14.mp3"></audio>
 </div>
 
 <div class="para" id="p15">
 <p class="ko" lang="ko">이가 아픕니다.</p>
 <p class="kana">イガ アプㇺニダ。<span class="rom">i-ga a-peum-ni-da</span></p>
 <p class="ja">歯が痛いです。</p>
-<audio controls preload="none" src="/assets/audio/0032/0032-15.mp3"></audio>
+<audio controls preload="none" src="/assets/audio/n02/n02-15.mp3"></audio>
 </div>
 
 ## れんしゅう
