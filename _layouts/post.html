@@ -4,7 +4,7 @@ layout: default
 <article class="wrap narrow post">
   <header class="post-head">
     <div class="post-meta-top">
-      {% if page.number %}<span class="post-no">No.{{ page.number }}</span>{% endif %}
+      {% if page.lesson %}<span class="post-no">第{{ page.lesson }}回</span>{% elsif page.number %}<span class="post-no">No.{{ page.number }}</span>{% endif %}
       {% if page.level %}<span class="badge level-{% if page.level == '入門' %}nyumon{% else %}shokyu{% endif %}">{{ page.level }}</span>{% endif %}
       {% if page.category %}{% assign cat = site.data.categories | where: "name", page.category | first %}<a class="badge cat" href="{{ cat.url }}">{{ page.category }}</a>{% endif %}
     </div>

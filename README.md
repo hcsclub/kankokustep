@@ -16,6 +16,11 @@
 | `_config.yml` | 사이트 설정 (애드센스 게시자 ID는 `adsense_client`에 입력) |
 | `CNAME` | 독자 도메인 kankokustep.com |
 
+글 번호는 난이도별로 따로 매깁니다.
+
+- 初級: `number: "0032"` → 화면에 `No.0032`, 폴더와 파일은 `0032/0032-01.mp3`
+- 入門(ハングル入門): `lesson: 4` → 화면에 `第4回`, 폴더와 파일은 `n04/n04-01.mp3`
+
 ## 깃허브 페이지 설정
 
 1. 저장소 Settings → Pages → Source: `Deploy from a branch`, Branch: `main` / `(root)`
