@@ -200,7 +200,7 @@ a.course-item:hover{background:#fff6e9;color:var(--ink)}
 .answer{margin:.6em 0 1em;background:var(--white);border:1px solid var(--line);border-radius:10px;padding:8px 16px}
 .answer summary{cursor:pointer;color:var(--navy);font-weight:500}
 .answer p{margin:.4em 0}
-@media (max-width:720px){.para .ko.letters{font-size:1.4rem}}
+@media (max-width:720px){.para .ko.letters{font-size:1.4rem}.read-table th,.read-table td{padding-left:4px;padding-right:4px}}
 .para .jamo{margin-left:14px;font-size:.7em;color:var(--coral)}
 .para .ja b{display:inline-block;margin-right:.6em;color:var(--navy)}
 .para .strokes{display:block;height:84px;width:auto;margin-top:10px;border-radius:6px}
