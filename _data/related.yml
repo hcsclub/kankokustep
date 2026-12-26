@@ -33,6 +33,7 @@ card-payment-korea: [korea-transit-card, five-day-market, five-day-market-grandm
 hangul-structure: [hangul-basic-vowels, welcome, korean-word-spacing]
 hangul-basic-vowels: [hangul-y-vowels, hangul-structure, topik-and-how-to-learn]
 hangul-y-vowels: [hangul-first-consonants, hangul-basic-vowels, jinjja-gwaenchana]
-hangul-first-consonants: [hangul-y-vowels, hangul-basic-vowels, korea-transit-card]
+hangul-first-consonants: [hangul-common-consonants, hangul-y-vowels, korea-transit-card]
+hangul-common-consonants: [hangul-first-consonants, hangul-basic-vowels, five-day-market]
 korea-transit-card: [card-payment-korea, talk-to-korean-travelers, five-day-market]
 birthday-seaweed-soup: [kimjang, metal-chopsticks, korean-senior-life]
