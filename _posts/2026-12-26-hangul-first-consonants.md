@@ -224,7 +224,7 @@ image: /assets/images/n04/n04-01.png
 
 ## まとめと次回
 
-<p>今日のポイントは三つです。①<span lang="ko">ㅇ</span> の席に子音を入れると、カ・ナ・タ・ラ行になる。②<span lang="ko">ㄱ</span> と <span lang="ko">ㄷ</span> は、語の途中でにごる。③似た音の子音は、形も似ている。次の第5回では、<span lang="ko">ㅁ ㅂ ㅅ ㅈ</span> の4つを学びます。読める単語が、またぐんとふえますよ。</p>
+<p>今日のポイントは三つです。①<span lang="ko">ㅇ</span> の席に子音を入れると、カ・ナ・タ・ラ行になる。②<span lang="ko">ㄱ</span> と <span lang="ko">ㄷ</span> は、語の途中でにごる。③似た音の子音は、形も似ている。次の<a href="/posts/hangul-common-consonants/">第5回</a>では、<span lang="ko">ㅁ ㅂ ㅅ ㅈ</span> の4つを学びます。読める単語が、またぐんとふえますよ。</p>
 
 ## 今日の単語
 
