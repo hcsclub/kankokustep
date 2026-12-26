@@ -171,6 +171,16 @@ a.badge.cat:hover{color:var(--coral)}
 .post-figure{margin:20px 0}
 .post-figure img{display:block;width:100%;border-radius:12px}
 .post-figure figcaption{font-size:.85rem;color:var(--muted);text-align:center;margin-top:6px}
+
+/* operator profile (about page) */
+.operator{display:flex;gap:24px;align-items:center;margin:20px 0}
+.operator-photo{flex:0 0 180px;margin:0}
+.operator-photo img{display:block;width:100%;height:auto;border-radius:12px}
+.operator-photo figcaption{font-size:.75rem;color:var(--muted);text-align:center;margin-top:6px}
+@media (max-width:560px){
+  .operator{flex-direction:column;gap:12px}
+  .operator-photo{flex:none;width:170px}
+}
 .para .ja small{display:block;margin-top:6px;font-size:.85rem;color:var(--muted)}
 
 /* ハングル入門 */
