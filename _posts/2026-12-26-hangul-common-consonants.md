@@ -241,7 +241,7 @@ image: /assets/images/n05/n05-01.png
 
 ## まとめと次回
 
-<p>今日のポイントは三つです。①<span lang="ko">ㅁ</span> はマ行、<span lang="ko">ㅂ</span> はパ行、<span lang="ko">ㅅ</span> はサ行、<span lang="ko">ㅈ</span> はチャ行。②<span lang="ko">ㅂ</span> と <span lang="ko">ㅈ</span> は語の途中でにごり、<span lang="ko">ㅅ</span> はにごらない。③漢字語は、一つの漢字の読み方を覚えるとつながっていく。次の第6回では、息を強く出す <span lang="ko">ㅋ ㅌ ㅍ ㅊ ㅎ</span> を学びます。これで、基本の24文字がすべてそろいます。</p>
+<p>今日のポイントは三つです。①<span lang="ko">ㅁ</span> はマ行、<span lang="ko">ㅂ</span> はパ行、<span lang="ko">ㅅ</span> はサ行、<span lang="ko">ㅈ</span> はチャ行。②<span lang="ko">ㅂ</span> と <span lang="ko">ㅈ</span> は語の途中でにごり、<span lang="ko">ㅅ</span> はにごらない。③漢字語は、一つの漢字の読み方を覚えるとつながっていく。次の<a href="/posts/hangul-aspirated-consonants/">第6回</a>では、息を強く出す <span lang="ko">ㅋ ㅌ ㅍ ㅊ ㅎ</span> を学びます。これで、基本の24文字がすべてそろいます。</p>
 
 ## 今日の単語
 
