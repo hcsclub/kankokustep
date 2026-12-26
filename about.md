@@ -19,9 +19,19 @@ description: 韓国語学習サイト「韓国語ステップ」の運営者情�
 
 ## 運営者プロフィール
 
+<div class="operator">
+<figure class="operator-photo">
+<img src="/assets/images/about/operator.webp" alt="運営者 辛光泰（シン・グァンテ）" width="400" height="440">
+<figcaption>※AIで補正した写真です</figcaption>
+</figure>
+<div class="operator-text" markdown="1">
+
 **辛光泰（シン・グァンテ）**
 
 韓国・江原道の華川（ファチョン）の山あいの村で暮らしています。華川は北漢江（プッカンガン）の上流にある、山と湖に囲まれた町です。冬に凍った川で行われる「華川ヤマメ祭り」には、毎年たくさんの人が訪れます。
+
+</div>
+</div>
 
 - 1961年、「火田民（ファジョンミン）」の家に生まれました。
   <small>※火田民：山の斜面を焼いて畑をつくり、山で暮らしていた農民のこと。</small>
