@@ -220,5 +220,5 @@ a.course-item:hover{background:#fff6e9;color:var(--ink)}
 @media (max-width:720px){.read-table.syllables th,.read-table.syllables td{padding:6px 0}.read-table.syllables td span{font-size:1.1rem}}
 .para .jamo{margin-left:14px;font-size:.7em;color:var(--coral)}
 .para .ja b{display:inline-block;margin-right:.6em;color:var(--navy)}
-.para .strokes{display:block;height:84px;width:auto;margin-top:10px;border-radius:6px}
-.para .strokes-2rows{height:172px}
+.para .strokes{display:block;height:auto;max-height:84px;width:auto;margin-top:10px;border-radius:6px}
+.para .strokes-2rows{max-height:172px}
