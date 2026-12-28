@@ -36,6 +36,7 @@ hangul-y-vowels: [hangul-first-consonants, hangul-basic-vowels, jinjja-gwaenchan
 hangul-first-consonants: [hangul-common-consonants, hangul-y-vowels, korea-transit-card]
 hangul-common-consonants: [hangul-aspirated-consonants, hangul-first-consonants, five-day-market]
 hangul-aspirated-consonants: [hangul-tense-consonants, hangul-common-consonants, kimjang]
-hangul-tense-consonants: [hangul-aspirated-consonants, hangul-common-consonants, kkachi-magpie]
+hangul-tense-consonants: [hangul-e-vowels, hangul-aspirated-consonants, kkachi-magpie]
+hangul-e-vowels: [hangul-tense-consonants, hangul-y-vowels, paroho-lake]
 korea-transit-card: [card-payment-korea, talk-to-korean-travelers, five-day-market]
 birthday-seaweed-soup: [kimjang, metal-chopsticks, korean-senior-life]
