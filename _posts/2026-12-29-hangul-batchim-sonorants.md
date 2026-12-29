@@ -267,7 +267,7 @@ image: /assets/images/n10/n10-01.png
 
 ## まとめと次回
 
-<p>今日のポイントは三つです。①パッチムは、最後に母音をつけずに止める。②「ン」は3つ。舌の <span lang="ko">ㄴ</span>、唇の <span lang="ko">ㅁ</span>、のどの <span lang="ko">ㅇ</span>。③<span lang="ko">ㅇ</span> は、上や左では無音、下では ng。次の第11回は、息も声もぴたっと止まる <span lang="ko">ㄱ ㄷ ㅂ</span> の仲間です。</p>
+<p>今日のポイントは三つです。①パッチムは、最後に母音をつけずに止める。②「ン」は3つ。舌の <span lang="ko">ㄴ</span>、唇の <span lang="ko">ㅁ</span>、のどの <span lang="ko">ㅇ</span>。③<span lang="ko">ㅇ</span> は、上や左では無音、下では ng。次の<a href="/posts/hangul-batchim-stops/">第11回</a>は、息も声もぴたっと止まる <span lang="ko">ㄱ ㄷ ㅂ</span> の仲間です。</p>
 
 ## 今日の単語
 
