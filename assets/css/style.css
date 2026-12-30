@@ -199,7 +199,8 @@ a.course-item:hover{background:#fff6e9;color:var(--ink)}
 .kana-table td:last-child{white-space:nowrap}
 /* 入門の記事 */
 .lesson-no{margin:0 0 12px;font-weight:700;color:var(--coral)}
-.para .ko.letters{font-size:1.7rem;font-weight:700}
+.para .ko.letters{font-size:1.7rem;font-weight:700;word-break:keep-all}
+.para .grp{display:inline-block;margin-right:1.8em}
 .para .rom{display:block;color:var(--muted);font-size:.85rem}
 .parts{display:flex;align-items:center;justify-content:center;gap:12px;margin:20px 0;color:var(--navy)}
 .parts div{flex:1;max-width:150px;text-align:center;border-radius:12px;padding:12px 6px;background:#dce7f3}

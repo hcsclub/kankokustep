@@ -34,8 +34,8 @@ image: /assets/images/n12/n12-01.png
 </figure>
 
 <div class="para" id="p01">
-<p class="ko letters" lang="ko">음　악　음악　단　어　단어</p>
-<p class="kana">ウㇺ　アㇰ　ウマㇰ　タン　オ　タノ<span class="rom">eum · ak · eu-mak · dan · eo · da-neo</span></p>
+<p class="ko letters" lang="ko"><span class="grp">음　악　음악</span><span class="grp">단　어　단어</span></p>
+<p class="kana"><span class="grp">ウㇺ　アㇰ　ウマㇰ</span><span class="grp">タン　オ　タノ</span><span class="rom"><span class="grp">eum · ak · eu-mak</span><span class="grp">dan · eo · da-neo</span></span></p>
 <p class="ja">1文字ずつ読んだあとに、つなげて読みます。変わる瞬間を聞いてください。</p>
 <audio controls preload="none" src="/assets/audio/n12/n12-01.mp3"></audio>
 </div>
