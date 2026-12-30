@@ -8,10 +8,8 @@
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
 <meta property="og:image" content="{{ site.url }}{{ page.image | default: '/assets/images/og-image.png' }}">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+KR:wght@400;500;700&family=Zen+Maru+Gothic:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/css/style.css">
+{% if page.body_class == "home" %}<link rel="preload" as="image" href="/assets/images/hero-bg.svg" type="image/svg+xml" fetchpriority="high">
+{% endif %}<link rel="stylesheet" href="/assets/css/style.css">
 {% if site.adsense_client != "" %}
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ site.adsense_client }}" crossorigin="anonymous"></script>
 {% endif %}

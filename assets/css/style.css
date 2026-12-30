@@ -1,10 +1,14 @@
 /* 韓国語ステップ */
+/* 글꼴은 휴대전화·컴퓨터에 이미 있는 것을 쓴다(웹폰트를 내려받지 않아 빠르고 화면이 밀리지 않음).
+   사이트 이름 「韓国語ステップ」 7글자만 Zen Maru Gothic(SIL OFL 1.1)에서 뽑아 아래에 넣어 두었다. */
+@font-face{font-family:"KS Logo";font-weight:700;src:url(data:font/woff2;base64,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) format("woff2")}
 :root{
   --ink:#24323a; --muted:#5f6d73; --navy:#1f4e5f; --coral:#e2725b; --sun:#f2a65a;
   --green:#4f7f6d; --cream:#fbf7f0; --sand:#f3ebdf; --line:#e4dccf; --white:#fff;
-  --ja:"Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif;
+  --ja:"Noto Sans JP","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic Medium","Yu Gothic",Meiryo,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
   --ko:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
-  --round:"Zen Maru Gothic",var(--ja);
+  --round:"Zen Maru Gothic","Hiragino Maru Gothic ProN",var(--ja);
+  --logo:"KS Logo",var(--round);
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -21,7 +25,7 @@ img{max-width:100%;height:auto}
 .header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--navy)}
 .brand-text{display:flex;flex-direction:column;line-height:1.2}
-.brand-ja{font-family:var(--round);font-weight:700;font-size:1.3rem;letter-spacing:.04em}
+.brand-ja{font-family:var(--logo);font-weight:700;font-size:1.3rem;letter-spacing:.04em}
 .brand-ko{font-size:.78rem;color:var(--coral);letter-spacing:.12em}
 .main-nav{display:flex;gap:8px}
 .main-nav a{text-decoration:none;font-weight:500;padding:8px 16px;border-radius:999px;color:var(--navy);border:1.5px solid var(--navy);font-size:.95rem;white-space:nowrap}
@@ -31,7 +35,7 @@ img{max-width:100%;height:auto}
 .hero{background:#fbf7f0 url(/assets/images/hero-bg.svg) center bottom/cover no-repeat;min-height:520px;display:flex;align-items:flex-start}
 .hero-inner{padding-top:64px;padding-bottom:200px;width:100%}
 .hero-kicker{display:inline-block;margin:0 0 10px;background:var(--white);color:var(--green);font-size:.9rem;font-weight:500;padding:4px 14px;border-radius:999px}
-.hero-title{font-family:var(--round);font-size:clamp(2.4rem,7vw,4rem);line-height:1.15;margin:0 0 14px;color:var(--navy);letter-spacing:.04em}
+.hero-title{font-family:var(--logo);font-size:clamp(2.4rem,7vw,4rem);line-height:1.15;margin:0 0 14px;color:var(--navy);letter-spacing:.04em}
 .hero-ko{display:block;font-family:var(--ko);font-size:.38em;color:var(--coral);letter-spacing:.3em;margin-top:8px;font-weight:700}
 .hero-lead{font-size:1.08rem;margin:0 0 26px;max-width:36em}
 .btn{display:inline-block;background:var(--coral);color:var(--white);text-decoration:none;font-weight:700;padding:12px 26px;border-radius:999px;box-shadow:0 4px 0 #b9533f}
@@ -145,7 +149,7 @@ a.badge.cat:hover{color:var(--coral)}
 
 /* footer */
 .site-footer{background:var(--navy);color:#d8e3e6;padding:40px 0 28px;text-align:center;font-size:.9rem}
-.footer-brand{display:flex;align-items:center;justify-content:center;gap:10px;font-family:var(--round);font-size:1.1rem;color:var(--white)}
+.footer-brand{display:flex;align-items:center;justify-content:center;gap:10px;font-family:var(--logo);font-weight:700;font-size:1.1rem;color:var(--white)}
 .footer-brand span span{font-family:var(--ko);font-size:.8rem;color:var(--sun);margin-left:6px}
 .footer-tagline{margin:8px 0 16px}
 .footer-nav{display:flex;justify-content:center;gap:20px;flex-wrap:wrap}
