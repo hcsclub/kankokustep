@@ -40,6 +40,7 @@ hangul-tense-consonants: [hangul-e-vowels, hangul-aspirated-consonants, kkachi-m
 hangul-e-vowels: [hangul-w-vowels, hangul-tense-consonants, paroho-lake]
 hangul-w-vowels: [hangul-batchim-sonorants, hangul-e-vowels, ondol]
 hangul-batchim-sonorants: [hangul-batchim-stops, hangul-w-vowels, korean-surnames]
-hangul-batchim-stops: [hangul-batchim-sonorants, metal-chopsticks, gimcheon-kimbap-festival]
+hangul-batchim-stops: [hangul-sound-changes, hangul-batchim-sonorants, metal-chopsticks]
+hangul-sound-changes: [hangul-batchim-stops, hangul-batchim-sonorants, jinjja-gwaenchana]
 korea-transit-card: [card-payment-korea, talk-to-korean-travelers, five-day-market]
 birthday-seaweed-soup: [kimjang, metal-chopsticks, korean-senior-life]
