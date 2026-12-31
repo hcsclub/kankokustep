@@ -44,6 +44,7 @@ hangul-batchim-stops: [hangul-sound-changes, hangul-batchim-sonorants, metal-cho
 hangul-sound-changes: [hangul-themed-words, hangul-batchim-stops, jinjja-gwaenchana]
 hangul-themed-words: [hangul-street-signs, hangul-sound-changes, san-vs-ssi]
 hangul-street-signs: [hangul-first-phrases, hangul-themed-words, korea-transit-card]
-hangul-first-phrases: [hangul-street-signs, korean-word-spacing, talk-to-korean-travelers]
+hangul-first-phrases: [write-your-name-in-hangul, hangul-street-signs, korean-word-spacing]
+write-your-name-in-hangul: [welcome, korean-surnames, talk-to-korean-travelers]
 korea-transit-card: [card-payment-korea, talk-to-korean-travelers, five-day-market]
 birthday-seaweed-soup: [kimjang, metal-chopsticks, korean-senior-life]
