@@ -227,3 +227,6 @@ a.course-item:hover{background:#fff6e9;color:var(--ink)}
 .para .ja b{display:inline-block;margin-right:.6em;color:var(--navy)}
 .para .strokes{display:block;height:auto;max-height:84px;width:auto;margin-top:10px;border-radius:6px}
 .para .strokes-2rows{max-height:172px}
+.para .line+.line{margin-top:16px;padding-top:14px;border-top:1px solid var(--line)}
+.para .line .ja{margin-top:4px;padding-top:0;border-top:0}
+.para .who{display:inline-block;width:1.7em;height:1.7em;line-height:1.7em;margin-right:.6em;border-radius:50%;background:var(--navy);color:#fff;font-size:.75em;text-align:center}
