@@ -372,7 +372,7 @@ image: /assets/images/n15/n15-01.png
 
 ## まとめと次回
 
-<p>28のひとことを全部覚える必要はありません。まずは <span lang="ko">안녕하세요</span>?、<span lang="ko">감사합니다</span>、<span lang="ko">이거 주세요</span> の3つを、すらすら言えるようにしてみてください。次の第16回は、いよいよ最終回。自分の名前をハングルで書きます。</p>
+<p>28のひとことを全部覚える必要はありません。まずは <span lang="ko">안녕하세요</span>?、<span lang="ko">감사합니다</span>、<span lang="ko">이거 주세요</span> の3つを、すらすら言えるようにしてみてください。次の<a href="/posts/write-your-name-in-hangul/">第16回</a>は、いよいよ最終回。自分の名前をハングルで書きます。</p>
 
 ## 今日の単語
 

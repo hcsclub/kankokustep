@@ -16,7 +16,7 @@ description: ハングルをまったく知らない方のための入門コー�
     <p>うれしいことに、読めるようになると意味までわかってしまう単語もたくさんあります。たとえば <span lang="ko">이유</span>（イユ）は「理由」、<span lang="ko">무리</span>（ムリ）は「無理」、<span lang="ko">도로</span>（トロ）は「道路」。韓国語と日本語は、漢字から生まれた言葉をたくさん分け合っているからです。</p>
 
     <h2>コースの目次</h2>
-    <p>全{{ site.data.nyumon.size }}回です。第1回から順番に公開していきます。</p>
+    <p>全{{ site.data.nyumon.size }}回が、すべてそろいました。第1回から順番に進めるのがおすすめです。</p>
     <ol class="course">
       {% for l in site.data.nyumon %}{% assign hit = nil %}{% if l.slug != "" %}{% assign hit = site.posts | where: "slug", l.slug | first %}{% endif %}
       <li>{% if hit %}<a class="course-item" href="{{ hit.url }}">{% else %}<div class="course-item">{% endif %}
