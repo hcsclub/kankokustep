@@ -47,4 +47,5 @@ hangul-street-signs: [hangul-first-phrases, hangul-themed-words, korea-transit-c
 hangul-first-phrases: [write-your-name-in-hangul, hangul-street-signs, korean-word-spacing]
 write-your-name-in-hangul: [welcome, korean-surnames, talk-to-korean-travelers]
 korea-transit-card: [card-payment-korea, talk-to-korean-travelers, five-day-market]
-birthday-seaweed-soup: [kimjang, metal-chopsticks, korean-senior-life]
+birthday-seaweed-soup: [kimjang, metal-chopsticks, jjamjjamyeon-half-and-half]
+jjamjjamyeon-half-and-half: [gomsin, metal-chopsticks, gimcheon-kimbap-festival]
